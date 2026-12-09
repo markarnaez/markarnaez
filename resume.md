@@ -32,7 +32,7 @@ Java and Spring Boot backend engineer with about 12 years of experience building
 #### *Software Engineer III - AVP* <time>April 2024 - Present</time>
 
 - Develop and support multiple Spring Boot microservices on Java 17+ in the Asset Record domain.
-- Led the migration of a service from Cassandra to Oracle using JPA, including schema and query design, query optimization, and over 90% JUnit code coverage.
+- Led the migration of a service with 7 Spring Boot REST APIs from Cassandra to Oracle using JPA, including schema and query design, query optimization, and over 90% JUnit code coverage.
 - Built dynamic search with the JPA Criteria API so optional fields that vary by caller are applied only when provided.
 - Analyzed query execution plans during the migration and compared filtering in Java versus in the query, pagination, and Oracle optimizer hints.
 - Automated the team's daily health checks in Python (AI-assisted), cutting the daily manual check from about 20 minutes to under 1 minute.
