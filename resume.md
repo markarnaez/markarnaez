@@ -16,11 +16,14 @@ https://github.com/markarnaez · mark.arnaez29@gmail.com · Philippines · [+639
 
 ## Profile Summary
 
-Seasoned Software Engineer with over 10 years of hands-on experience in developing innovative software solutions that drive business success. Skilled in aligning technology with client objectives, with a proven track record of delivering critical features on time and improving system performance. Expertise in leading cross-functional teams, implementing complex solutions, and driving continuous improvements. Committed to staying ahead of emerging technologies and actively contributing to team growth and knowledge sharing.
+Java and Spring Boot backend engineer with about 12 years of experience building and supporting microservices for banking (JPMorganChase) and telecommunications (Amdocs). Experience includes Oracle and JPA, Cassandra, big-data systems (Hadoop, HBase, Hive, and Kafka), and CI/CD and DevOps automation.
 
 ## Skills
 
-`Java` `Springboot` `Hadoop` `HBase` `Hive` `SQL` `NoSQL` `Mapr` `Kafka` `KSql` `HDFS` `Linux` `Shell` `Python` `JavaScript` `Ansible` `Jenkins` `Maven` `HTTP` `XML` `JSON` `SOAP` `Git` `GitHub` `OOP` `REST` `Web Services` `DevOps` `Agile` `SDLC` `Backend` `Database` `API` `Big Data` `CI/CD` `Cassandra` `Mockito` `JUnit`
+**Languages:** `Java` `Java 17` `Python` `JavaScript` `Shell`<br>
+**Frameworks & Testing:** `Spring Boot` `JPA` `Hibernate` `Criteria API` `JUnit` `Mockito` `REST` `SOAP`<br>
+**Databases & Data:** `Oracle` `SQL` `Cassandra` `Hadoop` `HBase` `Hive` `HDFS` `MapR` `Kafka` `ksqlDB`<br>
+**DevOps & Tools:** `Git` `GitHub` `Maven` `Jenkins` `Ansible` `Linux` `Docker` `Kubernetes` `CI/CD` `DevOps`
 
 ## Experiences
 
@@ -28,8 +31,11 @@ Seasoned Software Engineer with over 10 years of hands-on experience in developi
 
 #### *Software Engineer III - AVP* <time>April 2024 - Present</time>
 
-- Migrated 7 Spring Boot APIs from Cassandra to Oracle/JPA, achieving over 90% JUnit code coverage and ensuring seamless data integration and system performance post-migration.
-- Performed comprehensive environment health checks and developed automated solutions to streamline monitoring tasks, improving system reliability and reducing manual oversight by 30%.
+- Develop and support multiple Spring Boot microservices on Java 17+ in the Asset Record domain.
+- Led the migration of a service with 7 Spring Boot REST APIs from Cassandra to Oracle using JPA, including schema and query design, query optimization, and over 90% JUnit code coverage.
+- Built dynamic search with the JPA Criteria API so optional fields that vary by caller are applied only when provided.
+- Analyzed query execution plans during the migration and compared filtering in Java versus in the query, pagination, and Oracle optimizer hints.
+- Automated the team's daily health checks in Python (AI-assisted), cutting the daily manual check from about 20 minutes to under 1 minute.
 - Configured and optimized CI/CD pipelines for deploying applications across multiple servers, resulting in a 40% reduction in deployment times and improved consistency across environments.
 - Engineered a utility to compare API results between two servers, providing key performance metrics such as time differences and matching/mismatching JSON response bodies, enabling quicker identification of discrepancies and enhancing troubleshooting.
 - Developed a SIT testing utility using FitNesse, which automatically compares application results between Production and the system under test, enabling early bug detection and reducing defect rate by 25% during new development cycles.
@@ -38,27 +44,27 @@ Seasoned Software Engineer with over 10 years of hands-on experience in developi
 
 #### *Software Engineering Specialist* <time>September 2021 - March 2024</time>
 
-- Advanced to a key role within the Research and Development (R&D) unit, contributing significantly to the project's success.
-- Introduced 3 critical features to the core product, using Java, in response to client requirements.
-- Addressed core product issues by delivering hotfixes and demonstrated expertise in debugging remote applications using Eclipse.
-- Implemented a standardized development workflow and crafted a tailored branching strategy, enhancing collaboration and code integration efficiency.
-- Explored KSQL and Confluent, translating findings into a real-time data processing feature with Kafka and HTTP Sink Connector.
-- Led a Proof of Concept for a microservices migration initiative, showcasing proficiency in React, JavaScript, HTML, and CSS  for frontend development.
+- Advanced to a key role in the Research and Development (R&D) unit and contributed to project delivery.
+- Introduced 3 Java features on the core product in response to client requirements.
+- Delivered hotfixes for core product issues and debugged remote applications in Eclipse.
+- Standardized the development workflow and introduced a branching strategy that improved collaboration and code integration.
+- Built a real-time data processing feature with Kafka and the HTTP Sink Connector after evaluating ksqlDB and Confluent.
+- Led a proof of concept for a microservices migration, using React, JavaScript, HTML, and CSS for the frontend.
 
 #### *Software Engineer (Advanced)* <time>April 2020 - August 2021</time>
 
-- Worked closely with Solution Architects to offer precise effort estimations, create detailed technical designs, and implement solutions for development, ensuring seamless execution.
+- Worked with Solution Architects on effort estimates, technical designs, and implementation.
 - Developed an Ansible-based automated deployment tool, reducing deployment duration by 70%.
-- Mentored junior team members, providing guidance in various development aspects, conducted code reviews, and promoted best practices.
-- Provided extensive support across project phases, resulting in a 15% reduction in software defects.
-- Played a key role in ensuring software quality and stability through active involvement in solutions, development, testing, and production.
+- Mentored junior team members, conducted code reviews, and promoted best practices.
+- Supported the project across phases, resulting in a 15% reduction in software defects.
+- Contributed to software quality and stability across solutions, development, testing, and production.
 
 #### *Software Engineer* <time>May 2017 - March 2020</time>
 
-- Customized the core product for a prominent Telco client in APAC, collaborating closely to develop tailored solutions aligned with their business requirements.
-- Innovated and documented the initial deployment process in Confluence, leading the first deployment of the customized product on a Linux environment.
+- Customized the core product for an APAC telco client to match their business requirements.
+- Documented the initial deployment process in Confluence and led the first Linux deployment of the customized product.
 - Developed and integrated multiple custom Java plugins for inbound and outbound connections to various external systems.
-- Implemented over 20 major features, establishing a significant contribution to the project.
+- Implemented over 20 features on the project.
 - Managed project source code using Git and Bitbucket server, handling branch merging, creating product RPM artifacts, designing release notes, and managing lab environments.
 
 ### Accenture, Philippines
@@ -66,10 +72,10 @@ Seasoned Software Engineer with over 10 years of hands-on experience in developi
 #### *Associate Software Engineer* <time>February 2015 - April 2017</time>
 
 - Designed and developed a DevOps-based CI/CD system utilizing Bitbucket, Nexus, Bamboo, and Ansible.
-- Created Bamboo build plans, resulting in a significant 30% reduction in code building time.
-- Developed Ansible playbooks to automate application deployment triggered by Bamboo, enhancing deployment efficiency and reliability.
-- Automated transactions on the Oracle HCM website using Selenium Web Driver and Jenkins, contributing to improved workflow efficiency.
-- Demonstrated proficiency in Oracle SOA (Service-Oriented Architecture) and OSB (Oracle Service Bus) within the Fusion Middleware technologies, contributing to the successful implementation of integration solutions
+- Created Bamboo build plans, reducing code building time by 30%.
+- Developed Ansible playbooks to automate application deployment triggered by Bamboo.
+- Automated transactions on the Oracle HCM website using Selenium WebDriver and Jenkins.
+- Contributed to integration solutions using Oracle SOA (Service-Oriented Architecture) and OSB (Oracle Service Bus) on Fusion Middleware.
 
 ## Education
 
@@ -82,19 +88,16 @@ Seasoned Software Engineer with over 10 years of hands-on experience in developi
 <div class="columns">
   <div>
     <ul>
-      <li>Oracle Fusion SOA Bootcamp - Accenture - <i>2015</i></li>
-      <li>ADF Testing Bootcamp - Accenture - <i>2016</i></li>
       <li>DevOps Academy - Accenture - <i>2016</i></li>
       <li>Java Programming Masterclass - Amdocs - <i>2018</i></li>
+      <li>Python Programming - Udemy - <i>2019</i></li>
     </ul>
   </div>
   <div>
     <ul>
-      <li>Python Programming - Udemy - <i>2019</i></li>
       <li>Docker - Udemy - <i>2019</i></li>
       <li>Jenkins - Udemy - <i>2020</i></li>
       <li>Kubernetes - LinkedIn Learning - <i>2023</i></li>
     </ul>
   </div>
 </div>
-
