@@ -18,7 +18,7 @@ https://github.com/markarnaez · mark.arnaez29@gmail.com · Philippines · [+639
 
 ## Professional Summary
 
-Senior Backend Software Engineer with 12 years of experience designing, developing, and maintaining enterprise applications and distributed systems in banking (JPMorganChase) and telecommunications (Amdocs). Builds Java and Spring Boot microservices, including database migration and query optimization, and uses AI coding agents with CI/CD automation to speed up engineering workflows and delivery.
+Senior Backend Software Engineer with 12 years of experience designing, developing, and maintaining enterprise applications and distributed systems across banking and telecommunications. Specialized in Java, Spring Boot, microservices, and database technologies, with hands-on experience in system modernization, database migration, query optimization, and CI/CD automation. Leverages AI coding agents to boost engineering productivity, accelerate troubleshooting, and streamline software delivery.
 
 ## Technical Skills
 
