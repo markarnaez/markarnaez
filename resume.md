@@ -24,7 +24,7 @@ Senior Backend Software Engineer with 12 years of experience designing, developi
 
 **Programming Languages:** `Java (8, 17, 21)` `Python` `JavaScript` `Shell Scripting`<br>
 **Backend Development & APIs:** `Spring Boot` `Spring Framework` `JPA` `Hibernate` `Criteria API` `REST APIs` `SOAP` `Microservices`<br>
-**Databases:** `Oracle` `Cassandra` `SQL`<br>
+**Databases:** `Oracle` `Cassandra` `MongoDB` `SQL`<br>
 **Big Data & Distributed Systems:** `Hadoop` `HBase` `Hive` `HDFS` `Kafka` `ksqlDB` `MapR`<br>
 **Testing & Quality Engineering:** `JUnit` `Mockito` `FitNesse` `Selenium WebDriver`<br>
 **DevOps & CI/CD:** `Jenkins` `Ansible` `Bamboo` `Maven` `Git` `Linux`<br>
