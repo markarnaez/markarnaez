@@ -41,7 +41,7 @@ Senior Backend Software Engineer with 12 years of experience designing, developi
 - Built dynamic search with the JPA Criteria API so optional fields that vary by caller are applied only when provided.
 - Analyzed query execution plans during the migration and compared filtering in Java versus in the query, pagination, and Oracle optimizer hints.
 - Developed a Python-based automation utility for daily application health checks, reducing manual verification time from approximately 20 minutes to under 1 minute (over 95% reduction).
-- Use AI coding agents to speed up development, troubleshooting, and internal automation.
+- Leveraged AI coding agents to accelerate development, troubleshooting, and internal automation.
 - Optimized CI/CD pipelines for multi-server application deployments, reducing deployment time by 40% while improving deployment consistency across environments.
 - Engineered an API comparison utility that compares a production build with a release-candidate build on the same database, detecting JSON payload regressions and response-time differences before release.
 - Developed a SIT testing utility using FitNesse, which automatically compares application results between Production and the system under test, enabling early bug detection and reducing defect rate by 25% during new development cycles.
