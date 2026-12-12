@@ -18,16 +18,17 @@ https://github.com/markarnaez · mark.arnaez29@gmail.com · Philippines · [+639
 
 ## Professional Summary
 
-Senior Backend Software Engineer with 12 years of experience designing, developing, and maintaining enterprise applications and distributed systems in banking (JPMorganChase) and telecommunications (Amdocs). Builds Java and Spring Boot microservices, including database migration and query optimization, and automates build and deployment with CI/CD.
+Senior Backend Software Engineer with 12 years of experience designing, developing, and maintaining enterprise applications and distributed systems in banking (JPMorganChase) and telecommunications (Amdocs). Builds Java and Spring Boot microservices, including database migration and query optimization, and uses AI coding agents with CI/CD automation to speed up engineering workflows and delivery.
 
 ## Technical Skills
 
-**Programming Languages:** `Java (17+)` `Python` `JavaScript` `Shell Scripting`<br>
+**Programming Languages:** `Java (8, 17, 21)` `Python` `JavaScript` `Shell Scripting`<br>
 **Backend Development & APIs:** `Spring Boot` `Spring Framework` `JPA` `Hibernate` `Criteria API` `REST APIs` `SOAP` `Microservices`<br>
 **Databases:** `Oracle` `Cassandra` `SQL`<br>
 **Big Data & Distributed Systems:** `Hadoop` `HBase` `Hive` `HDFS` `Kafka` `ksqlDB` `MapR`<br>
 **Testing & Quality Engineering:** `JUnit` `Mockito` `FitNesse` `Selenium WebDriver`<br>
-**DevOps & CI/CD:** `Jenkins` `Ansible` `Bamboo` `Maven` `Git` `Linux`
+**DevOps & CI/CD:** `Jenkins` `Ansible` `Bamboo` `Maven` `Git` `Linux`<br>
+**AI-Assisted Engineering:** `AI Coding Agents`
 
 ## Experience
 
@@ -36,12 +37,13 @@ Senior Backend Software Engineer with 12 years of experience designing, developi
 #### *Software Engineer III - AVP* <time>April 2024 - Present</time>
 
 - Develop and support multiple Spring Boot microservices on Java 17+ in the Asset Record domain.
-- Led the migration of a Spring Boot service comprising 7 REST APIs from Cassandra to Oracle, driving database schema design, JPA implementation, and query optimization while achieving over 90% JUnit test coverage.
+- Led the migration of a Spring Boot service comprising 7 REST APIs from Cassandra to Oracle, with schema design, JPA implementation, and query optimization that enabled flexible relational querying and dynamic search, stronger data consistency, and simpler data access and maintenance, at over 90% JUnit test coverage.
 - Built dynamic search with the JPA Criteria API so optional fields that vary by caller are applied only when provided.
 - Analyzed query execution plans during the migration and compared filtering in Java versus in the query, pagination, and Oracle optimizer hints.
 - Developed a Python-based automation utility for daily application health checks, reducing manual verification time from approximately 20 minutes to under 1 minute (over 95% reduction).
+- Use AI coding agents to speed up development, troubleshooting, and internal automation.
 - Optimized CI/CD pipelines for multi-server application deployments, reducing deployment time by 40% while improving deployment consistency across environments.
-- Engineered an API comparison utility to validate responses across application environments, automatically identifying JSON payload discrepancies and measuring response-time differences to accelerate troubleshooting and regression analysis.
+- Engineered an API comparison utility that compares a production build with a release-candidate build on the same database, detecting JSON payload regressions and response-time differences before release.
 - Developed a SIT testing utility using FitNesse, which automatically compares application results between Production and the system under test, enabling early bug detection and reducing defect rate by 25% during new development cycles.
 
 ### Amdocs, Philippines
@@ -57,7 +59,7 @@ Senior Backend Software Engineer with 12 years of experience designing, developi
 #### *Software Engineer (Advanced)* <time>April 2020 - August 2021</time>
 
 - Developed an Ansible-based automated deployment tool, reducing deployment duration by 70%.
-- Mentored junior team members, conducted code reviews, and promoted best practices.
+- Mentored 5-6 junior engineers, conducted code reviews, and promoted best practices.
 - Worked with Solution Architects on effort estimates, technical designs, and implementation.
 - Supported the project across phases, resulting in a 15% reduction in software defects.
 
