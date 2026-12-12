@@ -86,8 +86,9 @@ Senior Backend Software Engineer with 12 years of experience designing, developi
 
 <h4><table style="width:100%;border:none;margin:0;"><tr><td style="border:none;padding:0;"><em>Bachelor of Science in Electronics Engineering</em></td><td style="border:none;padding:0;text-align:right;font-style:italic;font-weight:bold;font-size:80%;white-space:nowrap;">April 2014</td></tr></table></h4>
 
-## Professional Development
+## Certifications & Professional Development
 
+- HashiCorp Certified: Terraform Associate – In Progress
 - Docker - Udemy - *2019*
 - Jenkins - Udemy - *2020*
 - Kubernetes - LinkedIn Learning - *2023*
